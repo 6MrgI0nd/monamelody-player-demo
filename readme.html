@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+</head>
+<body>
+<p><a href="./terms.html">利用規約</a>
+<a href="./index.html">もどる</a></p>
+このサイトの説明：<br>
+　Monapartyトークンに紐づけされたIPFSネットワーク上の音楽を再生できます<br>
+　今のところmpurseウォレット内にあるもののみに対応しています<br>
+　アイデアを投げることが目的のデモとして作成されました<br>
+　改善や拡張などはご自由になさってください<br>
+
+注意事項：<br>
+　当ページのほとんどのコードはGeminiに生成してもらったものです。ご了承ください<br>
+　脆弱性に関する知識もないため、盗難されても痛手でないウォレットでの利用を推奨します<br>
+
+再生可能なファイル：<br>
+　FLMML形式で書かれた楽譜ファイルのみ(16kbまでに制限)。拡張子は.mmlまたは.flmmlにしています（中身はテキストファイル）<br>
+
+<br>
+IPFSネットワーク上にアップロードするにあたって：<br>
+    アップロードしたファイルが別のサーバーにpinされた場合、discriptionを書き換えても消すことはできません。<br>
+　権利者の許諾を取らない場合、オリジナルまたは著作権が失効しているものをアップロードしてください<br>
+　AI生成物の場合、後述のDescriptionにて"is-ai-generated"を true にしてください（サイトの機能としては未実装）<br>
+　著作権はアップロードされた本人に帰属します<br>
+
+Descriptionの書き込み形式(仮)：<br>
+　ネットワーク上にアップロードした楽譜ファイルのcidをDescriptionに追加することで紐づけが行なえます<br>
+　形式はmonacard2.0に準拠します（monamelody部のみでも動作は可能）<br>
+  {<br>
+      "monacard": {<br>
+　 　　　　"_leave_out": "割愛",<br>
+      },<br>
+      "monamelody": {<br>
+          "title": "モナーのうた",<br>
+          "desc": "作曲：モナー"<br>
+          "is-ai-generated": true/false<br>
+          "format":"flmml"<br>
+          "cid": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"<br>
+      }<br>
+  }<br>
+    注：Descriptionはモナコインのチェーン上に残るため個人情報やパスフレーズなどは書き込まないでください<br>
+
+</body>
+<footer>
+連絡先：
+権利・法的に問題のあるコード、楽譜などを発見された場合以下にご連絡ください。
+（連絡先記載予定）
+</footer>
+</html>

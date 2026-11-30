@@ -1,0 +1,17 @@
+# 環境変数・秘密鍵
+.env
+.env.*
+*.pem
+
+# 依存関係・ビルド成果物
+node_modules/
+dist/
+build/
+__pycache__/
+
+# OS・エディタ固有ファイル
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
