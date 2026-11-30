@@ -1,6 +1,7 @@
 # Monamelody Player(demo)
 
-Monapartyのトークンに紐づいた MML（Music Macro Language）データを IPFS から取得し、ブラウザ上で再生する Web アプリケーションです。
+Monapartyのトークンに紐づいた MML（Music Macro Language）データを IPFS から取得し、ブラウザ上で再生する Web アプリケーション（デモ版）です。
+コードはほとんどGeminiに生成してもらったものです。ご了承ください
 
 ## 公開ページ
 https://github.io/6MrgI0nd/monamelody-player-demo
