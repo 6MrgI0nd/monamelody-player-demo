@@ -15,7 +15,7 @@ https://6mrgi0nd.github.io/monamelody-player-demo/
 3. 保有している Monamelody対応トークンの一覧が表示されたら、再生したい曲のボタンをクリックします。
 ## 仕様及び登録方法
 1. 対応ファイル
-    **FlMML**（おー氏作~~http://flmml.codeplex.com~~現在は閉鎖）対応のテキストファイル
+    **FlMML**（おー氏作（~~http://flmml.codeplex.com~~ 現在は閉鎖））対応のテキストファイル
     拡張子は**.flmml**または**.mml**。負荷軽減のためファイルサイズは**16Kb**までに制限中
     以上の条件を満たすファイルをIPFSネットワーク上にアップロードし、CIDを控えてください。
 2. 仕様
