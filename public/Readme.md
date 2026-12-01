@@ -27,13 +27,14 @@ https://6mrgi0nd.github.io/monamelody-player-demo/
 　 　　　　"leave_out": "割愛",
 },
 "monamelody": {
-"title": "モナーのうた",
-"desc": "作曲：モナー"
-"is-ai-generated": true/false
-"format":"flmml"
-"cid": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+"title": "Innsbruck ich muss dich lassen-short",
+"desc": "Originally composed by Heinrich Isaac",
+"is-ai-generated": false,
+"format":"flmml",
+"cid": "bafkreigk564vgjogyni3ahbnge3msms6nhhsdo7nb7xgtc6qwwni2lovoq"
 }}
 ```
+現在、当アプリで実際に利用するものは"Monamelody"以下の"cid"のみとなります
 些細な表記ミスで（「**,**」の位置を間違えるなど）Monacardも正常に読み込めなくなります。書き換える際は十分に注意してください。 
 
 ## 使用ライブラリ・ライセンス
