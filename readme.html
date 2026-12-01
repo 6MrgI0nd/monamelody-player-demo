@@ -84,19 +84,18 @@
       トークンのdescriptionへJSON形式で書き込みます。（<a href="https://mona.jp" target="_blank" rel="noopener noreferrer">参考：Monacard2.0仕様</a>）
       <p>例：</p>
       <pre><code>{
-  "monacard": {
-    "leave_out": "割愛"
-  },
-  "monamelody": {
-    "title": "モナーのうた",
-    "desc": "作曲：モナー",
-    "is-ai-generated": false,
-    "format": "flmml",
-    "cid": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
-  }
-}</code></pre>
+"monacard": {
+　 　　　　"leave_out": "割愛",
+},
+"monamelody": {
+          "title": "Innsbruck ich muss dich lassen-short",
+          "desc": "Originally composed by Heinrich Isaac",
+          "is-ai-generated": false,
+          "format":"flmml",
+          "cid": "bafkreigk564vgjogyni3ahbnge3msms6nhhsdo7nb7xgtc6qwwni2lovoq"
+}}</code></pre>
       <div class="note">
-        些細な表記ミスで（「<strong>,</strong>」の位置を間違えるなど）Monacardも正常に読み込めなくなります。書き換える際は十分に注意してください。
+        現在、当アプリで実際に利用するものは"Monamelody"以下の"cid"のみとなります。些細な表記ミスで（「<strong>,</strong>」の位置を間違えるなど）Monacardも正常に読み込めなくなります。書き換える際は十分に注意してください。
       </div>
     </li>
   </ol>
