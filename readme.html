@@ -2,51 +2,112 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>README - Monamelody Player(demo)</title>
+  <p><a href="./terms.html">利用規約</a>
+  <a href="./index.html">戻る</a></p>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+      color: #24292f;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    h1, h2 {
+      border-bottom: 1px solid #d0d7de;
+      padding-bottom: 0.3em;
+    }
+    pre {
+      background-color: #f6f8fa;
+      padding: 16px;
+      border-radius: 6px;
+      overflow-x: auto;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace;
+      background-color: #f6f8fa;
+      padding: 0.2em 0.4em;
+      border-radius: 3px;
+    }
+    pre code {
+      background-color: transparent;
+      padding: 0;
+    }
+    a {
+      color: #0969da;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .note {
+      background-color: #fff8c5;
+      border-left: 4px solid #d4a72c;
+      padding: 10px 15px;
+      margin: 15px 0;
+    }
+  </style>
 </head>
 <body>
-<p><a href="./terms.html">利用規約</a>
-<a href="./index.html">もどる</a></p>
-このサイトの説明：<br>
-　Monapartyトークンに紐づけされたIPFSネットワーク上の音楽を再生できます<br>
-　今のところmpurseウォレット内にあるもののみに対応しています<br>
-　アイデアを投げることが目的のデモとして作成されました<br>
-　改善や拡張などはご自由になさってください<br>
+  <h1>Monamelody Player(demo)</h1>
 
-注意事項：<br>
-　当ページのほとんどのコードはGeminiに生成してもらったものです。ご了承ください<br>
-　脆弱性に関する知識もないため、盗難されても痛手でないウォレットでの利用を推奨します<br>
+  <p>
+    Monapartyのトークンに紐づいた MML（Music Macro Language）データを IPFS から取得し、ブラウザ上で再生する Web アプリケーション（デモ版）です。<br>
+    本格的なサービスを作るためでなく、MonacoinやMonaparty、MMLなどの技術を活用するアイデアを投げることを目的として作成されました。<br>
+    改善や拡張などご自由になさってください。
+  </p>
 
-再生可能なファイル：<br>
-　FLMML形式で書かれた楽譜ファイルのみ(16kbまでに制限)。拡張子は.mmlまたは.flmmlにしています（中身はテキストファイル）<br>
+  <p>コードはほとんどGeminiに生成してもらったものです。ご了承ください。</p>
 
-<br>
-IPFSネットワーク上にアップロードするにあたって：<br>
-    アップロードしたファイルが別のサーバーにpinされた場合、discriptionを書き換えても消すことはできません。<br>
-　権利者の許諾を取らない場合、オリジナルまたは著作権が失効しているものをアップロードしてください<br>
-　AI生成物の場合、後述のDescriptionにて"is-ai-generated"を true にしてください（サイトの機能としては未実装）<br>
-　著作権はアップロードされた本人に帰属します<br>
+  <h2>Demoページ</h2>
+  <p><a href="https://github.io" target="_blank" rel="noopener noreferrer">https://github.io</a></p>
 
-Descriptionの書き込み形式(仮)：<br>
-　ネットワーク上にアップロードした楽譜ファイルのcidをDescriptionに追加することで紐づけが行なえます<br>
-　形式はmonacard2.0に準拠します（monamelody部のみでも動作は可能）<br>
-  {<br>
-      "monacard": {<br>
-　 　　　　"_leave_out": "割愛",<br>
-      },<br>
-      "monamelody": {<br>
-          "title": "モナーのうた",<br>
-          "desc": "作曲：モナー"<br>
-          "is-ai-generated": true/false<br>
-          "format":"flmml"<br>
-          "cid": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"<br>
-      }<br>
-  }<br>
-    注：Descriptionはモナコインのチェーン上に残るため個人情報やパスフレーズなどは書き込まないでください<br>
+  <h2>Demoページの使い方</h2>
+  <ol>
+    <li>ブラウザ拡張機能 <a href="https://github.com" target="_blank" rel="noopener noreferrer">Mpurse</a> をインストールし、ログインします。</li>
+    <li>ページ内の「Mpurseに接続」ボタンを押してアドレスを連携します。</li>
+    <li>保有している Monamelody対応トークンの一覧が表示されたら、再生したい曲のボタンをクリックします。</li>
+  </ol>
+
+  <h2>仕様及び登録方法</h2>
+  <ol>
+    <li>
+      <strong>対応ファイル</strong><br>
+      <strong>FlMML</strong>（おー氏作 <s>http://codeplex.com</s> 現在は閉鎖）対応のテキストファイル<br>
+      拡張子は <strong>.flmml</strong> または <strong>.mml</strong>。負荷軽減のためファイルサイズは <strong>16Kb</strong> までに制限中。<br>
+      以上の条件を満たすファイルをIPFSネットワーク上にアップロードし、CIDを控えてください。
+    </li>
+    <li>
+      <strong>仕様</strong><br>
+      トークンのdescriptionへJSON形式で書き込みます。（<a href="https://mona.jp" target="_blank" rel="noopener noreferrer">参考：Monacard2.0仕様</a>）
+      <p>例：</p>
+      <pre><code>{
+  "monacard": {
+    "leave_out": "割愛"
+  },
+  "monamelody": {
+    "title": "モナーのうた",
+    "desc": "作曲：モナー",
+    "is-ai-generated": false,
+    "format": "flmml",
+    "cid": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  }
+}</code></pre>
+      <div class="note">
+        些細な表記ミスで（「<strong>,</strong>」の位置を間違えるなど）Monacardも正常に読み込めなくなります。書き換える際は十分に注意してください。
+      </div>
+    </li>
+  </ol>
+
+  <h2>使用ライブラリ・ライセンス</h2>
+  <p>本プロジェクトでは以下のオープンソースソフトウェアを使用しています。各ライセンスの詳細は <code>public/THIRD-PARTY-LICENSES.txt</code> をご参照ください。開発者ならびに関係者の皆様に感謝します。</p>
+  <ul>
+    <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">@helia/verified-fetch</a> (Apache-2.0 OR MIT)</li>
+    <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">flmml-on-html5</a> (BSD 3-Clause License)</li>
+  </ul>
 
 </body>
-<footer>
-連絡先：
-権利・法的に問題のあるコード、楽譜などを発見された場合以下にご連絡ください。
-（連絡先記載予定）
-</footer>
 </html>
+
