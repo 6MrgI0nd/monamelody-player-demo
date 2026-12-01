@@ -23,15 +23,15 @@ https://6mrgi0nd.github.io/monamelody-player-demo/
 例
 ```
 {
-"monacard": {
-　 　　　　"leave_out": "割愛",
+   "monacard": {
+         "leave_out": "割愛",
 },
-"monamelody": {
-"title": "Innsbruck ich muss dich lassen-short",
-"desc": "Originally composed by Heinrich Isaac",
-"is-ai-generated": false,
-"format":"flmml",
-"cid": "bafkreigk564vgjogyni3ahbnge3msms6nhhsdo7nb7xgtc6qwwni2lovoq"
+   "monamelody": {
+         "title": "Innsbruck ich muss dich lassen-short",
+         "desc": "Originally composed by Heinrich Isaac",
+         "is-ai-generated": false,
+         "format":"flmml",
+         "cid": "bafkreigk564vgjogyni3ahbnge3msms6nhhsdo7nb7xgtc6qwwni2lovoq"
 }}
 ```
 現在、当アプリで実際に利用するものは"Monamelody"以下の"cid"のみとなります
