@@ -6,9 +6,9 @@ Monapartyのトークンに紐づいた MML（Music Macro Language）データ�
 
 コードはほとんどGeminiに生成してもらったものです。ご了承ください
 
-## [Demoページ](https://6mrgi0nd.github.io/monamelody-player-demo/)
+## [Demo](https://6mrgi0nd.github.io/monamelody-player-demo/)
 
-## Demoページの使い方
+## Demoの使い方
 1. ブラウザ拡張機能 [Mpurse](https://github.com/tadajam/mpurse) をインストールし、ログインします。
 2. ページ内の「Mpurseに接続」ボタンを押してアドレスを連携します。
 3. 保有している Monamelodyに対応するトークンの一覧が表示されたら、再生したい曲のボタンをクリックします。
