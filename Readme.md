@@ -14,25 +14,27 @@ https://6mrgi0nd.github.io/monamelody-player-demo/
 2. ページ内の「Mpurseに接続」ボタンを押してアドレスを連携します。
 3. 保有している Monamelody対応トークンの一覧が表示されたら、再生したい曲のボタンをクリックします。
 ## 仕様及び登録方法
-1. 対応ファイル
+1. 対応ファイル  
     **FlMML**（おー氏作（~~http://flmml.codeplex.com~~ 現在は閉鎖））対応のテキストファイル
     拡張子は **.flmml** または **.mml** 。負荷軽減のためファイルサイズは**16Kb**までに制限中
     以上の条件を満たすファイルをIPFSネットワーク上にアップロードし、CIDを控えてください。
-2. 仕様
+3. 仕様  
     トークンのdescriptionへJSON形式で書き込みます。[参考：Monacard2.0仕様](https://card.mona.jp/monacard2)
+
 例
 ```
 {
    "monacard": {
          "leave_out": "割愛",
-},
+   },
    "monamelody": {
          "title": "Innsbruck ich muss dich lassen-short",
          "desc": "Originally composed by Heinrich Isaac",
          "is-ai-generated": false,
          "format":"flmml",
          "cid": "bafkreigk564vgjogyni3ahbnge3msms6nhhsdo7nb7xgtc6qwwni2lovoq"
-}}
+   }
+}
 ```
 現在、当アプリで実際に利用するものは"Monamelody"以下の"cid"のみとなります
 些細な表記ミスで（「**,**」の位置を間違えるなど）Monacardも正常に読み込めなくなります。書き換える際は十分に注意してください。 
