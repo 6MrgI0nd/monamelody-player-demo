@@ -12,10 +12,10 @@ Monapartyのトークンに紐づいた MML（Music Macro Language）データ�
 1. ブラウザ拡張機能 [Mpurse](https://github.com/tadajam/mpurse) をインストールし、ログインします。
 2. ページ内の「Mpurseに接続」ボタンを押してアドレスを連携します。
 3. 保有している Monamelodyに対応するトークンの一覧が表示されたら、再生したい曲のボタンをクリックします。
-## 仕様及び登録方法
-1. 対応ファイル  
-    **FlMML**（おー氏作（~~http://flmml.codeplex.com~~ 現在は閉鎖））対応のテキストファイル
-    拡張子は **.flmml** または **.mml** 。負荷軽減のためファイルサイズは**16Kb**までに制限中
+## 登録方法及び登録方法
+1. 登録方法  
+    FlMML（おー氏作（~~http://flmml.codeplex.com~~ 現在は閉鎖））対応のテキストファイル
+    拡張子は .flmml または .mml 。負荷軽減のためファイルサイズは16Kbまでに制限中
     以上の条件を満たすファイルをIPFSネットワーク上にアップロードし、CIDを控えてください。
 3. 仕様  
     トークンのdescriptionへJSON形式で書き込みます。[参考：Monacard2.0仕様](https://card.mona.jp/monacard2)
