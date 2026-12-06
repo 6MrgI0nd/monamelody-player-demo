@@ -30,12 +30,13 @@
    "monamelody": {
          "title": "Innsbruck ich muss dich lassen-short",
          "desc": "Originally composed by Heinrich Isaac",
-         "isAiGenerated": false,　　Javascriptで一般的なキャメルケースに変更予定
+         "isAiGenerated": false,
          "format":"flmml",
          "cid": "bafkreigk564vgjogyni3ahbnge3msms6nhhsdo7nb7xgtc6qwwni2lovoq"
    }
 }
 ```
+（Javascriptではキャメルケース（isAiGeneratedのように大文字と小文字を併用）が一般的なようです。）  
 現在、本アプリで実際に利用するものは"Monamelody"以下の"cid"のみとなります。  
 些細な表記ミスで（「**,**」を打ち間違えるなど）Monacardも正常に読み込めなくなります。書き換える際はバックアップを取るなどしてください。  
 
