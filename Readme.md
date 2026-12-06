@@ -30,7 +30,7 @@
    "monamelody": {
          "title": "Innsbruck ich muss dich lassen-short",
          "desc": "Originally composed by Heinrich Isaac",
-         "is-ai-generated": false,
+         "isAiGenerated": false,　　Javascriptで一般的なキャメルケースに変更予定
          "format":"flmml",
          "cid": "bafkreigk564vgjogyni3ahbnge3msms6nhhsdo7nb7xgtc6qwwni2lovoq"
    }
