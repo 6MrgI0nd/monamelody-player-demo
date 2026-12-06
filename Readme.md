@@ -25,7 +25,7 @@
 ```
 {
    "monacard": {
-         "leaveOut": "割愛",
+         "example": "例",
    },
    "monamelody": {
          "title": "Innsbruck ich muss dich lassen-short",
