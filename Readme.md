@@ -6,8 +6,7 @@ Monapartyのトークンに紐づいた MML（Music Macro Language）データ�
 
 コードはほとんどGeminiに生成してもらったものです。ご了承ください
 
-## Demoページ
-https://6mrgi0nd.github.io/monamelody-player-demo/
+## [Demoページ](https://6mrgi0nd.github.io/monamelody-player-demo/)
 
 ## Demoページの使い方
 1. ブラウザ拡張機能 [Mpurse](https://github.com/tadajam/mpurse) をインストールし、ログインします。
