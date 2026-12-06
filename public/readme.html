@@ -54,15 +54,12 @@
   <h1>Monamelody Player(demo)</h1>
 
   <p>
-    Monapartyのトークンに紐づいた MML（Music Macro Language）データを IPFS から取得し、ブラウザ上で再生する Web アプリケーション（デモ版）です。<br>
-    本格的なサービスを作るためでなく、MonacoinやMonaparty、MMLなどの技術を活用するアイデアを投げることを目的として作成されました。<br>
-    改善や拡張などご自由になさってください。
+   これはMonaparty(Counterpartyを基にしたMonacoinブロックチェーン上のプラットフォーム)のトークンに紐づいた MML（Music Macro Language）データを IPFS から取得し、ブラウザ上で再生する Web アプリのデモ版です。<br>
+    本格的なサービスを作るためでなく、ここで紹介する既存の技術やプロジェクトを活用するアイデアを投げることを目的として作成されました。<br>
+    使用ライブラリ以外の部分関する改善拡張等はご自由になさってください。
   </p>
 
-  <p>コードはほとんどGeminiに生成してもらったものです。ご了承ください。</p>
-
-  <h2>Demoページ</h2>
-  <p><a href="https://github.io" target="_blank" rel="noopener noreferrer">https://github.io</a></p>
+  <p>コードはほとんどGeminiに生成してもらったものです。ご了承ください。権利、またはセキュリティ上問題のあるコードが含まれていた場合はご報告いただければ幸いです。</p>
 
   <h2>Demoページの使い方</h2>
   <ol>
@@ -71,12 +68,12 @@
     <li>保有している Monamelody対応トークンの一覧が表示されたら、再生したい曲のボタンをクリックします。</li>
   </ol>
 
-  <h2>仕様及び登録方法</h2>
+  <h2>登録方法及び仕様</h2>
   <ol>
     <li>
       <strong>対応ファイル</strong><br>
-      <strong>FlMML</strong>（おー氏作 <s>http://codeplex.com</s> 現在は閉鎖）対応のテキストファイル<br>
-      拡張子は <strong>.flmml</strong> または <strong>.mml</strong>。負荷軽減のためファイルサイズは <strong>16Kb</strong> までに制限中。<br>
+      FlMML（おー氏作 <s>http://codeplex.com</s> 現在は閉鎖）対応のテキストファイル<br>
+      拡張子は <strong>.flmml</strong> または <strong>.mml</strong>。負荷軽減のためファイルサイズは 16Kb までに制限中。<br>
       以上の条件を満たすファイルをIPFSネットワーク上にアップロードし、CIDを控えてください。
     </li>
     <li>
@@ -90,14 +87,15 @@
 "monamelody": {
           "title": "Innsbruck ich muss dich lassen-short",
           "desc": "Originally composed by Heinrich Isaac",
-          "is-ai-generated": false,
+          "isAiGenerated": false,
           "format":"flmml",
           "cid": "bafkreigk564vgjogyni3ahbnge3msms6nhhsdo7nb7xgtc6qwwni2lovoq"
 }}</code></pre>
       <div class="note">
         現在、当アプリで実際に利用するものは"Monamelody"以下の"cid"のみとなります<br>
-        些細な表記ミスで（「<strong>,</strong>」の位置を間違えるなど）Monacardも正常に読み込めなくなります。書き換える際は十分に注意してください。
+        些細な表記ミスで（「,」を打ち間違えるなど）Monacardも正常に読み込めなくなります。書き換える際はバックアップを取るなどしてください。<br>
       </div>
+        Javascriptではキャメルケース（"isAiGenerated"のようにアンダーバー等を使わず大文字と小文字を併用して表記）が一般的なようです。
     </li>
   </ol>
 
