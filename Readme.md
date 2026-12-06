@@ -1,6 +1,6 @@
 # Monamelody Player(demo)
 
-Monapartyのトークンに紐づいた MML（Music Macro Language）データを IPFS から取得し、ブラウザ上で再生する Web アプリケーション（デモ版）です。
+Monapartyのトークンに紐づいた MML（Music Macro Language）データを IPFS から取得し、ブラウザ上で再生する Web アプリ（デモ版）です。
 本格的なサービスを作るためでなくMonacoinやMonaprty、MMLなどの技術を活用するアイデアを投げることを目的として作成されました
 改善や拡張などご自由になさってください
 
@@ -38,7 +38,7 @@ https://6mrgi0nd.github.io/monamelody-player-demo/
 些細な表記ミスで（「**,**」の位置を間違えるなど）Monacardも正常に読み込めなくなります。書き換える際は十分に注意してください。 
 
 ## 使用ライブラリ・ライセンス
-本プロジェクトでは以下のオープンソースソフトウェアを使用しています。各ライセンスの詳細は `public/THIRD-PARTY-LICENSES.txt` をご参照ください。開発者ならびに関係者の皆様に感謝します。
+本アプリでは以下のオープンソースソフトウェアを使用しています。各ライセンスの詳細は `public/THIRD-PARTY-LICENSES.txt` をご参照ください。開発者ならびに関係者の皆様に感謝します。
 
 * [@helia/verified-fetch](https://github.com/ipfs/helia-verified-fetch) (Apache-2.0 OR MIT)
 * [flmml-on-html5](https://github.com/argentum384/flmml-on-html5) (BSD 3-Clause License)
